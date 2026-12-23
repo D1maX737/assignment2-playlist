@@ -6,7 +6,6 @@ This program is the core of a small music app. An artist has a name, a genre and
 
 ### Class diagram
 
-<!-- TODO: add docs/classes.png -->
 ![Class diagram](docs/classes.png)
 
 ## How to compile and run
@@ -21,7 +20,6 @@ java -cp out LabTests
 
 ## Screenshots
 
-<!-- TODO: add docs/screenshots/main.png and docs/screenshots/tests.png -->
 Main output:
 
 ![Main output](docs/screenshots/main.png)
